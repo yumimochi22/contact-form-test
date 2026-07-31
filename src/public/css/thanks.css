@@ -1,0 +1,33 @@
+body {
+    background-color: #f7f4f2;
+    color: #8b7969;
+    font-family: sans-serif;
+}
+
+.header {
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.header__inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header__logo {
+    color: #8b7969;
+    font-size: 28px;
+    text-decoration: none;
+}
+
+.thanks__content {
+  margin: 0 auto;
+  padding: 30px 15px;
+  max-width: 1230px;
+}
+
+.thanks__heading {
+  margin-bottom: 40px;
+  text-align: center;
+}

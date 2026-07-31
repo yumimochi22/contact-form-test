@@ -1,0 +1,122 @@
+body {
+    background-color: #f7f4f2;
+    color: #8b7969;
+    font-family: sans-serif;
+}
+
+.header {
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.header__inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header__logo {
+    color: #8b7969;
+    font-size: 28px;
+    text-decoration: none;
+}
+
+.contact-form__content {
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+.contact-form__heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+ h2 {
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.form__group {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.form__group--title {
+    width: 30%;
+    padding-bottom: 30px;
+}
+
+.form__label--item {
+    font-weight: bold;
+}
+
+.form__label--required {
+    color: red;
+    margin-left: 5px;
+}
+
+.form__group-content {
+    width: 70%;
+}
+
+.form__input--name {
+    display: flex;
+    gap: 20px;
+}
+
+.form__input--name input {
+    flex: 1;
+}
+
+.form__input-text input,
+.form__input--text input,
+.form__input--select,
+.form__input--textarea textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form__input--textarea textarea {
+    height: 150px;
+    resize: none;
+}
+
+.tel-group {
+    display: flex;
+    gap: 10px;
+}
+
+.tel-input {
+    flex: 1;
+}
+
+.form__button {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.form__button-submit {
+    width: 160px;
+    padding: 12px;
+    background-color: #8b7969;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.form__error {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.form__input--text input {
+    width: 100% !important;
+    display: block;
+}
